@@ -66,3 +66,7 @@ This section has moved here: https://facebook.github.io/create-react-app/docs/de
 ### `npm run build` fails to minify
 
 This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+
+## Maintained development toolchain
+
+Use Node.js 24.15 or newer, then `npm ci`, `npm start`, `npm test`, and `npm run build`. Vite replaces the unmaintained Create React App build chain. Production output remains in `build/`. Historical Create React App instructions above are superseded by these commands.
