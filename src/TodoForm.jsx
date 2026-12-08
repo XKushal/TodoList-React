@@ -1,5 +1,5 @@
 import React, { Component } from 'react';
-import uuid from 'uuid/v4';
+
 import './NewTodoForm.css';
 
 class TodoForm extends Component {
@@ -17,7 +17,7 @@ class TodoForm extends Component {
 
 	handleSubmit(evt) {
 		evt.preventDefault();
-		this.props.createTodo({ ...this.state, id: uuid(), completed: false });
+		this.props.createTodo({ ...this.state, id: crypto.randomUUID(), completed: false });
 		this.setState({ task: '' });
 	}
 	render() {
