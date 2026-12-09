@@ -1,3 +1,4 @@
+import { createTodoId } from './createTodoId';
 import React, { Component } from 'react';
 
 import './NewTodoForm.css';
@@ -17,7 +18,7 @@ class TodoForm extends Component {
 
 	handleSubmit(evt) {
 		evt.preventDefault();
-		this.props.createTodo({ ...this.state, id: crypto.randomUUID(), completed: false });
+		this.props.createTodo({ ...this.state, id: createTodoId(), completed: false });
 		this.setState({ task: '' });
 	}
 	render() {
